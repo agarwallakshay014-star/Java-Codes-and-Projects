@@ -9,9 +9,10 @@ class Main12
         System.out.print("Enter 2nd number: ");
         int b = sc.nextInt();
         
-        System.out.println("Enter 1 for Addition , 2 for Substration, 3 for Multiplication, 4 for Divison, 5 for Remainder: ");
+        System.out.print("Enter 1 for Addition , 2 for Substration, 3 for Multiplication, 4 for Divison, 5 for Remainder: ");
         
         int Calculator = sc.nextInt();
+        System.out.print("The Answer is : ");
 
         switch(Calculator)
         {
