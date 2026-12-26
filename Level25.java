@@ -1,0 +1,13 @@
+import java.util.*;
+
+public class Level25
+{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner (System.in);
+        System.out.print("Enter Character: ");
+        char c = sc.next().charAt(0);
+
+        System.out.print("The Character is : "+c);
+    }
+}
